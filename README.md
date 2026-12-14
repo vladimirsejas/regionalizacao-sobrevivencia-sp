@@ -24,6 +24,8 @@ Na medida ponderada pela população, o mapa oficial fica no meio dos mapas sort
 
 Para reproduzir: `scripts/06_vizinhanca.py` (requer a malha municipal IBGE 2025), `scripts/07_sortear_mapas.py` e `scripts/08_comparar.py`.
 
+Diagnósticos das cadeias: `scripts/09_diagnosticos.py` (requer `arviz==1.3.0`), grava `outputs/diagnosticos_cadeias.csv`. Análises de robustez, definidas depois dos resultados principais: `scripts/10_robustez.py`, grava os arquivos `outputs/robustez_*.csv`.
+
 ## Cobertura da esperança de vida (Mosaico-SUS 0.12.2)
 
 | | Homens | Mulheres |

@@ -23,3 +23,7 @@ outputs/*
 !outputs/comparacao_SP.csv
 !outputs/sorteio_SP.json
 !outputs/vizinhanca_SP.json
+!outputs/diagnosticos_cadeias.csv
+!outputs/robustez_cenarios.csv
+!outputs/robustez_global.csv
+!outputs/robustez_distancia.csv
