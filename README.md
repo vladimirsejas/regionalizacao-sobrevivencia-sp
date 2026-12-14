@@ -1,6 +1,6 @@
 # Regionalização e desigualdades de sobrevivência em São Paulo
 
-Pesquisa de Vladimir Queiroz Sejas (Fatec Rio Claro Prof. Álvares Gracioli). Projeto em andamento: a comparação entre o mapa oficial e 1.000 mapas sorteados está calculada; falta o artigo.
+Projeto em andamento: a comparação entre o mapa oficial e 1.000 mapas sorteados está calculada; falta o artigo.
 
 ## Pergunta
 
@@ -39,7 +39,7 @@ Diagnósticos das cadeias: `scripts/09_diagnosticos.py` (requer `arviz==1.3.0`),
 Só é necessário para reproduzir o cálculo. Na pasta do projeto:
 
 ```powershell
-py -3.12 -m pip install --force-reinstall --no-deps https://github.com/vladimirsejas/mosaico-sus/archive/refs/heads/main.zip
+# Instale o Mosaico-SUS 0.12.2 (endereço do código omitido durante a avaliação por pares)
 py -3.12 -m pip install pandas numpy
 py -3.12 scripts/03_calcular_e0_sp_ambos.py
 ```
