@@ -18,6 +18,7 @@ def main():
     parser.add_argument("--malha", type=Path, default=ROOT / "data/raw/SP_Municipios_2022.shp")
     parser.add_argument("--codigo", default="CD_MUN")
     parser.add_argument("--tipo", choices=["rook", "queen"], default="rook")
+    parser.add_argument("--crs-vizinhanca", default="EPSG:5880")
     parser.add_argument("--tolerancia", type=float, default=0.0)
     parser.add_argument("--saida", type=Path, default=ROOT / "outputs/vizinhanca_municipal.json")
     args = parser.parse_args()
@@ -39,8 +40,9 @@ def main():
             f"Faltantes={sorted(codigos_cib-codigos_malha)[:10]}; "
             f"extras={sorted(codigos_malha-codigos_cib)[:10]}."
         )
+    malha_projetada = malha.to_crs(args.crs_vizinhanca)
     grafo, diagnostico = construir_grafo_vizinhanca(
-        malha, coluna_codigo="codigo_ibge_7", tipo=args.tipo, tolerancia=args.tolerancia
+        malha_projetada, coluna_codigo="codigo_ibge_7", tipo=args.tipo, tolerancia=args.tolerancia
     )
     args.saida.parent.mkdir(parents=True, exist_ok=True)
     payload = {
@@ -48,7 +50,8 @@ def main():
         "arestas": [list(edge) for edge in sorted(tuple(sorted(e)) for e in grafo.edges)],
         "nos": sorted(grafo.nodes),
         "fonte_malha": str(args.malha),
-        "crs": str(malha.crs),
+        "crs_origem": str(malha.crs),
+        "crs_vizinhanca": str(malha_projetada.crs),
     }
     args.saida.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(diagnostico, ensure_ascii=False, indent=2))
