@@ -1,0 +1,94 @@
+{
+  "parametros": {
+    "cadeias": 10,
+    "mapas_por_cadeia": 100,
+    "aquecimento": 5000,
+    "intervalo": 200,
+    "tolerancia": 0.25,
+    "semente": 20261214
+  },
+  "mapas": 1000,
+  "mapas_distintos": 1000,
+  "cadeias": [
+    {
+      "cadeia": 0,
+      "semente": 20261214,
+      "tentativas": 27170,
+      "pares_oficiais_mantidos_media": 0.7022857142857143,
+      "primeiro_mapa": 0.7032258064516129,
+      "ultimo_mapa": 0.6672811059907834
+    },
+    {
+      "cadeia": 1,
+      "semente": 20261215,
+      "tentativas": 26942,
+      "pares_oficiais_mantidos_media": 0.6984608294930875,
+      "primeiro_mapa": 0.6866359447004609,
+      "ultimo_mapa": 0.7059907834101382
+    },
+    {
+      "cadeia": 2,
+      "semente": 20261216,
+      "tentativas": 27037,
+      "pares_oficiais_mantidos_media": 0.7015760368663595,
+      "primeiro_mapa": 0.7179723502304147,
+      "ultimo_mapa": 0.680184331797235
+    },
+    {
+      "cadeia": 3,
+      "semente": 20261217,
+      "tentativas": 26847,
+      "pares_oficiais_mantidos_media": 0.6950875576036866,
+      "primeiro_mapa": 0.7087557603686636,
+      "ultimo_mapa": 0.688479262672811
+    },
+    {
+      "cadeia": 4,
+      "semente": 20261218,
+      "tentativas": 26815,
+      "pares_oficiais_mantidos_media": 0.6949400921658986,
+      "primeiro_mapa": 0.7105990783410139,
+      "ultimo_mapa": 0.7087557603686636
+    },
+    {
+      "cadeia": 5,
+      "semente": 20261219,
+      "tentativas": 26893,
+      "pares_oficiais_mantidos_media": 0.6966912442396314,
+      "primeiro_mapa": 0.7004608294930875,
+      "ultimo_mapa": 0.727188940092166
+    },
+    {
+      "cadeia": 6,
+      "semente": 20261220,
+      "tentativas": 26889,
+      "pares_oficiais_mantidos_media": 0.6976866359447004,
+      "primeiro_mapa": 0.6857142857142857,
+      "ultimo_mapa": 0.6829493087557603
+    },
+    {
+      "cadeia": 7,
+      "semente": 20261221,
+      "tentativas": 26915,
+      "pares_oficiais_mantidos_media": 0.7010691244239631,
+      "primeiro_mapa": 0.6912442396313364,
+      "ultimo_mapa": 0.6903225806451613
+    },
+    {
+      "cadeia": 8,
+      "semente": 20261222,
+      "tentativas": 26806,
+      "pares_oficiais_mantidos_media": 0.6927557603686636,
+      "primeiro_mapa": 0.6857142857142857,
+      "ultimo_mapa": 0.6737327188940092
+    },
+    {
+      "cadeia": 9,
+      "semente": 20261223,
+      "tentativas": 26950,
+      "pares_oficiais_mantidos_media": 0.6983870967741936,
+      "primeiro_mapa": 0.6709677419354839,
+      "ultimo_mapa": 0.719815668202765
+    }
+  ]
+}

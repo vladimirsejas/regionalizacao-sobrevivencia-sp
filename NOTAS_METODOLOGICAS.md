@@ -49,7 +49,7 @@ Regra fixada pelo pesquisador em 14/12/2026, antes de qualquer comparação: em 
 
 ## Estado
 
-Em 14/12/2026: a esperança de vida municipal de 2008–2024 foi calculada para os dois sexos (Mosaico-SUS 0.12.2) e auditada; a matriz do Anexo I da CIB nº 84/2025 foi transcrita e validada. Estão pendentes a confirmação da ponderação principal, a definição da vizinhança, o sorteio dos mapas e a comparação. Não há resultado empírico comparativo.
+Em 14/12/2026: e0 municipal, matriz oficial, vizinhança, sorteio e comparação estão concluídos (ver Resultados). Falta o manuscrito.
 
 ## Vizinhança municipal
 
@@ -62,3 +62,16 @@ Etapa `scripts/06_vizinhanca.py`, a partir da malha municipal do IBGE 2025 (`dat
 3. São Paulo forma sozinha uma região em todos os mapas, como no oficial. Nas outras 61 regiões, a população da k-ésima menor região de cada mapa sorteado fica a no máximo 25% da k-ésima menor região oficial.
 
 O limite de 25% é uma escolha do pesquisador, proposta durante a preparação do estudo; não deriva de norma.
+
+## Resultados (14/12/2026)
+
+1.000 mapas distintos (10 cadeias ReCom de 100 mapas, 5.000 recombinações descartadas, um mapa a cada 200, semente 20261214; execução repetida com arquivo idêntico). Tabela completa em `outputs/comparacao_SP.csv`.
+
+- **Medida principal (ponderada por pessoas-ano):** a partição oficial fica no meio da distribuição nos cinco períodos e nos dois sexos (percentis 43 a 61; p de cauda superior 0,39 a 0,57).
+- **Medida secundária (peso igual por município):** a oficial fica na parte alta (percentis 87 a 100; p de 0,001 a 0,13), com p abaixo de 0,05 em quatro dos cinco períodos em cada sexo (a exceção é 2008–2009). São comparações correlacionadas, sem correção para multiplicidade.
+
+### Limites
+
+- **Sem a capital:** como São Paulo é região isolada em todos os mapas, sua retirada não altera a variância dentro das regiões e não pode mudar a posição da oficial. Essa análise não funciona como teste de sensibilidade neste desenho.
+- Todas as cadeias partem do mapa oficial. Os mapas mantêm, em média, cerca de 70% das duplas de municípios vizinhos que estão na mesma região oficial. As conclusões são condicionais a este mecanismo de sorteio.
+- Os intervalos de cada e0 municipal não são propagados para a comparação.

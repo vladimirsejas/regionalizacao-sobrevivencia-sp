@@ -1,0 +1,19 @@
+{
+  "malha_sha256": "3ea8041f69e10e68045ff1275616f01673d94019d8105a00212354b80a067c3c",
+  "criterio": "segmento de divisa compartilhado",
+  "municipios": 645,
+  "pares_vizinhos": 1779,
+  "componentes_no_estado": 2,
+  "fora_do_componente_principal": [
+    [
+      "Ilhabela"
+    ]
+  ],
+  "regioes_oficiais_descontiguas": {
+    "LITORAL NORTE": [
+      [
+        "Ilhabela"
+      ]
+    ]
+  }
+}

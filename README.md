@@ -1,6 +1,6 @@
 # Regionalização e desigualdades de sobrevivência em São Paulo
 
-Pesquisa de Vladimir Queiroz Sejas (Fatec Rio Claro Prof. Álvares Gracioli). Projeto em andamento: a esperança de vida municipal e a matriz oficial estão prontas; **ainda não há resultados da comparação**.
+Pesquisa de Vladimir Queiroz Sejas (Fatec Rio Claro Prof. Álvares Gracioli). Projeto em andamento: a comparação entre o mapa oficial e 1.000 mapas sorteados está calculada; falta o artigo.
 
 ## Pergunta
 
@@ -14,9 +14,15 @@ O estudo não avalia qualidade, acesso ou eficiência dos serviços, nem afirma 
 |---|---|
 | 1. Esperança de vida dos 645 municípios, por sexo | Calculada e auditada (arquivos em `data/processed/`) |
 | 2. Lista oficial das 62 Regiões de Saúde (CIB nº 84/2025) | Transcrita e validada (`data/raw/cib84_2025_municipios.csv`) |
-| 3. 1.000 mapas sorteados | Falta programar |
-| 4. Comparação estatística | Funções prontas; falta aplicar |
-| 5. Análise sem a capital | Depois das etapas anteriores |
+| 3. 1.000 mapas sorteados | 1.000 mapas gerados (`scripts/07_sortear_mapas.py`) |
+| 4. Comparação estatística | Calculada (`outputs/comparacao_SP.csv`) |
+| 5. Análise sem a capital | Calculada; não altera a posição da oficial por construção |
+
+## Resultado principal
+
+Na medida ponderada pela população, o mapa oficial fica no meio dos mapas sorteados (percentis 43 a 61). Com peso igual por município, fica na parte alta (percentis 87 a 100). Leia os limites em [NOTAS_METODOLOGICAS.md](NOTAS_METODOLOGICAS.md#resultados-14122026).
+
+Para reproduzir: `scripts/06_vizinhanca.py` (requer a malha municipal IBGE 2025), `scripts/07_sortear_mapas.py` e `scripts/08_comparar.py`.
 
 ## Cobertura da esperança de vida (Mosaico-SUS 0.12.2)
 

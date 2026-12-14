@@ -19,3 +19,7 @@ outputs/*
 !data/processed/metadados_e0_SP_2008-2024_sexo*.json
 !outputs/auditoria_e0_SP_2008-2024_sexo*.json
 !data/raw/vizinhanca_municipal_SP.csv
+!data/processed/mapas_sorteados.csv
+!outputs/comparacao_SP.csv
+!outputs/sorteio_SP.json
+!outputs/vizinhanca_SP.json
