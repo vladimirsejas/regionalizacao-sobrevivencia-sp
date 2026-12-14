@@ -45,4 +45,4 @@ A série solicitada para esta etapa é 2008–2024, sem incluir 2025. Como o Mos
 
 ## Estado
 
-O script de cálculo foi ajustado para solicitar 2008–2024 e preservar explicitamente a janela inicial parcial. Os valores municipais reais ainda não foram calculados nesta sessão; a execução depende do ambiente Windows com acesso ao FTP e Mosaico-SUS instalado. A partição oficial a partir do Anexo I da CIB nº 84/2025 ainda não foi validada e mapas sorteados ainda não foram gerados. Nenhum resultado empírico comparativo está disponível.
+Em 14/12/2026: a esperança de vida municipal de 2008–2024 foi calculada para os dois sexos (Mosaico-SUS 0.12.2) e auditada; a matriz do Anexo I da CIB nº 84/2025 foi transcrita e validada. Estão pendentes a regra para municípios sem estimativa, a confirmação da ponderação principal, a definição da vizinhança, o sorteio dos mapas e a comparação. Não há resultado empírico comparativo.

@@ -1,0 +1,277 @@
+{
+  "registros_descartados": {
+    "lidos": 5174714,
+    "sexo": 1175,
+    "idade": 10576,
+    "municipio": 0,
+    "municipio_fora_das_ufs": 0,
+    "descartados": 11751,
+    "por_arquivo": [
+      {
+        "uf": "SP",
+        "ano": 2008,
+        "lidos": 249247,
+        "sexo": 55,
+        "idade": 743,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 798
+      },
+      {
+        "uf": "SP",
+        "ano": 2009,
+        "lidos": 256627,
+        "sexo": 81,
+        "idade": 732,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 813
+      },
+      {
+        "uf": "SP",
+        "ano": 2010,
+        "lidos": 264951,
+        "sexo": 61,
+        "idade": 805,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 866
+      },
+      {
+        "uf": "SP",
+        "ano": 2011,
+        "lidos": 270367,
+        "sexo": 65,
+        "idade": 865,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 930
+      },
+      {
+        "uf": "SP",
+        "ano": 2012,
+        "lidos": 270432,
+        "sexo": 64,
+        "idade": 874,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 938
+      },
+      {
+        "uf": "SP",
+        "ano": 2013,
+        "lidos": 276980,
+        "sexo": 62,
+        "idade": 822,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 884
+      },
+      {
+        "uf": "SP",
+        "ano": 2014,
+        "lidos": 281624,
+        "sexo": 75,
+        "idade": 761,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 836
+      },
+      {
+        "uf": "SP",
+        "ano": 2015,
+        "lidos": 287645,
+        "sexo": 66,
+        "idade": 718,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 784
+      },
+      {
+        "uf": "SP",
+        "ano": 2016,
+        "lidos": 296359,
+        "sexo": 68,
+        "idade": 678,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 746
+      },
+      {
+        "uf": "SP",
+        "ano": 2017,
+        "lidos": 294753,
+        "sexo": 71,
+        "idade": 621,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 692
+      },
+      {
+        "uf": "SP",
+        "ano": 2018,
+        "lidos": 298313,
+        "sexo": 66,
+        "idade": 531,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 597
+      },
+      {
+        "uf": "SP",
+        "ano": 2019,
+        "lidos": 306190,
+        "sexo": 56,
+        "idade": 437,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 493
+      },
+      {
+        "uf": "SP",
+        "ano": 2020,
+        "lidos": 349635,
+        "sexo": 83,
+        "idade": 437,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 520
+      },
+      {
+        "uf": "SP",
+        "ano": 2021,
+        "lidos": 431616,
+        "sexo": 109,
+        "idade": 464,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 573
+      },
+      {
+        "uf": "SP",
+        "ano": 2022,
+        "lidos": 354056,
+        "sexo": 73,
+        "idade": 454,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 527
+      },
+      {
+        "uf": "SP",
+        "ano": 2023,
+        "lidos": 334303,
+        "sexo": 52,
+        "idade": 319,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 371
+      },
+      {
+        "uf": "SP",
+        "ano": 2024,
+        "lidos": 351616,
+        "sexo": 68,
+        "idade": 315,
+        "municipio": 0,
+        "municipio_fora_das_ufs": 0,
+        "descartados": 383
+      }
+    ]
+  },
+  "periodos_incompletos": [
+    {
+      "periodo": "2005-2009",
+      "anos_presentes": [
+        2008,
+        2009
+      ],
+      "anos_faltantes": [
+        2005,
+        2006,
+        2007
+      ],
+      "calculado": true
+    }
+  ],
+  "simulacoes": 1000,
+  "semente": 20261124,
+  "harmonizacao_codigos_ibge": {
+    "linhas_recebidas": 3225,
+    "linhas_harmonizadas": 3225,
+    "codigos_municipais_distintos": 645,
+    "linhas_excluidas_nao_municipais": 0,
+    "registros_nao_municipais_excluidos": [],
+    "metodo": "correspondência explícita codigo_ibge_6 -> codigo_ibge_7; registros especiais conhecidos excluídos e auditados"
+  },
+  "procedencia_mosaico": {
+    "fontes": {
+      "SIM": {
+        "servidor": "ftp.datasus.gov.br",
+        "caminho": "/dissemin/publicos/SIM/CID10/DORES/DO%s%d.dbc",
+        "campos": [
+          "SEXO",
+          "IDADE",
+          "CODMUNRES"
+        ]
+      },
+      "POPSVS": {
+        "servidor": "ftp.datasus.gov.br",
+        "caminho": "/dissemin/publicos/IBGE/POPSVS/POPSBR%02d.zip",
+        "campos": [
+          "COD_MUN",
+          "SEXO",
+          "IDADE",
+          "POP"
+        ]
+      },
+      "CADMUN": {
+        "servidor": "ftp.datasus.gov.br",
+        "caminho": "/dissemin/publicos/SIM/CID10/TABELAS/CADMUN.DBF",
+        "campos": [
+          "MUNCOD",
+          "UFCOD",
+          "MICROCOD"
+        ]
+      }
+    },
+    "anos": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "ufs": [
+      "SP"
+    ],
+    "nivel": "municipio",
+    "sexo": "1",
+    "causa": null,
+    "metodo_causa": null,
+    "supressao": {
+      "minimo_obitos": 100,
+      "minimo_populacao": 1000
+    },
+    "periodos_incompletos": "incluir",
+    "intervalos": "95% por simulação de Poisson dos óbitos, condicionais à população observada: as pessoas-ano (denominadores) ficam fixas",
+    "simulacoes": 1000,
+    "semente": 20261124
+  },
+  "versao_mosaico_sus": "0.12.2",
+  "periodo_da_pesquisa": "2008-2024",
+  "periodo_2025_incluido": false,
+  "nota_periodizacao": "A janela Mosaico 2005-2009 usa somente 2008 e 2009 nesta extração; periodo_completo=False e periodo_efetivo=2008-2009 identificam a janela parcial. As janelas seguintes seguem a periodização nativa do Mosaico-SUS."
+}

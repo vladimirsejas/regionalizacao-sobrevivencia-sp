@@ -1,6 +1,6 @@
 # Regionalização e desigualdades de sobrevivência em São Paulo
 
-Pesquisa de Vladimir Queiroz Sejas (Fatec Rio Claro Prof. Álvares Gracioli). Projeto em andamento: **ainda não há resultados**.
+Pesquisa de Vladimir Queiroz Sejas (Fatec Rio Claro Prof. Álvares Gracioli). Projeto em andamento: a esperança de vida municipal e a matriz oficial estão prontas; **ainda não há resultados da comparação**.
 
 ## Pergunta
 
@@ -12,15 +12,23 @@ O estudo não avalia qualidade, acesso ou eficiência dos serviços, nem afirma 
 
 | Etapa | Situação |
 |---|---|
-| 1. Esperança de vida dos 645 municípios, por sexo | Script pronto; falta rodar |
-| 2. Lista oficial das 62 Regiões de Saúde (CIB nº 84/2025) | Validador pronto; falta transcrever a lista |
+| 1. Esperança de vida dos 645 municípios, por sexo | Calculada e auditada (arquivos em `data/processed/`) |
+| 2. Lista oficial das 62 Regiões de Saúde (CIB nº 84/2025) | Transcrita e validada (`data/raw/cib84_2025_municipios.csv`) |
 | 3. 1.000 mapas sorteados | Falta programar |
 | 4. Comparação estatística | Funções prontas; falta aplicar |
 | 5. Análise sem a capital | Depois das etapas anteriores |
 
-## Como calcular a esperança de vida (Windows, PowerShell)
+## Cobertura da esperança de vida (Mosaico-SUS 0.12.2)
 
-Na pasta do projeto:
+| | Homens | Mulheres |
+|---|---:|---:|
+| Linhas (645 municípios × 5 períodos) | 3.225 | 3.225 |
+| Com esperança de vida | 2.165 | 1.891 |
+| Em branco (suprimida) | 1.060 | 1.334 |
+
+## Como recalcular a esperança de vida (Windows, PowerShell)
+
+Só é necessário para reproduzir o cálculo. Na pasta do projeto:
 
 ```powershell
 py -3.12 -m pip install --force-reinstall --no-deps https://github.com/vladimirsejas/mosaico-sus/archive/refs/heads/main.zip
@@ -41,13 +49,14 @@ py -3.12 scripts/05_auditar_e0_municipal.py --entrada data/processed/e0_municipa
 
 - **Períodos:** 2008–2009 (parcial), 2010–2014, 2015–2019, 2020–2021 (pandemia) e 2022–2024.
 - **Município pequeno:** com menos de 100 óbitos ou 1.000 pessoas-ano, a esperança de vida fica em branco. Não se preenche por estimativa própria.
-- **Município ignorado:** óbitos sem cidade informada ficam fora das linhas municipais e são contados nos metadados (`reconciliacao_obitos`).
+- **Município ignorado:** óbitos sem cidade informada ficam fora das linhas municipais. O script atual os conta nos metadados (`reconciliacao_obitos`); os arquivos versionados foram gerados antes desse campo. Somando os dois sexos, de 2008 a 2024, são 4.540 óbitos.
 
 ## Pastas
 
 - `scripts/`: etapas, na ordem dos números. `02` confere o mapa do SAD-REG, que é apenas um complemento e não é a divisão oficial.
 - `src/regionalizacao/`: funções usadas pelos scripts.
-- `data/raw/`: lista dos municípios (IBGE) e fonte oficial das Regiões de Saúde.
+- `data/raw/`: lista dos municípios (IBGE), matriz e fonte oficial das Regiões de Saúde.
+- `data/processed/` e `outputs/`: resultados municipais, metadados e auditorias.
 - `tests/`: testes automáticos (`py -3.12 -m pytest -q`).
 
 Detalhes do método em [NOTAS_METODOLOGICAS.md](NOTAS_METODOLOGICAS.md).

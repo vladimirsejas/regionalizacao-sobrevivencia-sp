@@ -1,0 +1,102 @@
+{
+  "linhas": 3225,
+  "municipios_referencia": 645,
+  "municipios_com_resultado": 645,
+  "codigos_ausentes": [],
+  "codigos_extras": [],
+  "cobertura_completa": true,
+  "e0_calculavel_total": 2165,
+  "e0_suprimido_ou_ausente_total": 1060,
+  "intervalos_invertidos": 0,
+  "intervalos_ausentes_em_e0_calculavel": 0,
+  "por_periodo_sexo": [
+    {
+      "periodo": "2005-2009",
+      "periodo_efetivo": "2008-2009",
+      "anos_periodo": "2008,2009",
+      "periodo_completo": false,
+      "sexo": "1",
+      "municipios_com_linha": 645,
+      "municipios_sem_linha": 0,
+      "e0_calculavel": 325,
+      "e0_suprimido_ou_ausente": 320,
+      "instaveis": 320,
+      "obitos_total": 283589,
+      "pessoas_ano_total": 40698910.0,
+      "e0_min": 65.05396304964276,
+      "e0_max": 77.67050990502636
+    },
+    {
+      "periodo": "2010-2014",
+      "periodo_efetivo": "2010-2014",
+      "anos_periodo": "2010,2011,2012,2013,2014",
+      "periodo_completo": true,
+      "sexo": "1",
+      "municipios_com_linha": 645,
+      "municipios_sem_linha": 0,
+      "e0_calculavel": 497,
+      "e0_suprimido_ou_ausente": 148,
+      "instaveis": 148,
+      "obitos_total": 751989,
+      "pessoas_ano_total": 104785024.0,
+      "e0_min": 67.37427781272851,
+      "e0_max": 77.68535840372263
+    },
+    {
+      "periodo": "2015-2019",
+      "periodo_efetivo": "2015-2019",
+      "anos_periodo": "2015,2016,2017,2018,2019",
+      "periodo_completo": true,
+      "sexo": "1",
+      "municipios_com_linha": 645,
+      "municipios_sem_linha": 0,
+      "e0_calculavel": 509,
+      "e0_suprimido_ou_ausente": 136,
+      "instaveis": 136,
+      "obitos_total": 799087,
+      "pessoas_ano_total": 108679292.0,
+      "e0_min": 67.55970631244205,
+      "e0_max": 79.43320246983106
+    },
+    {
+      "periodo": "2020-2021 pandemia",
+      "periodo_efetivo": "2020-2021",
+      "anos_periodo": "2020,2021",
+      "periodo_completo": true,
+      "sexo": "1",
+      "municipios_com_linha": 645,
+      "municipios_sem_linha": 0,
+      "e0_calculavel": 382,
+      "e0_suprimido_ou_ausente": 263,
+      "instaveis": 263,
+      "obitos_total": 425548,
+      "pessoas_ano_total": 44211331.0,
+      "e0_min": 66.08830875377237,
+      "e0_max": 75.33923027015723
+    },
+    {
+      "periodo": "2022-2024",
+      "periodo_efetivo": "2022-2024",
+      "anos_periodo": "2022,2023,2024",
+      "periodo_completo": true,
+      "sexo": "1",
+      "municipios_com_linha": 645,
+      "municipios_sem_linha": 0,
+      "e0_calculavel": 452,
+      "e0_suprimido_ou_ausente": 193,
+      "instaveis": 193,
+      "obitos_total": 551492,
+      "pessoas_ano_total": 66621524.0,
+      "e0_min": 66.96224143799928,
+      "e0_max": 78.88800622227363
+    }
+  ],
+  "periodos_parciais": [
+    {
+      "periodo_efetivo": "2008-2009",
+      "periodo_mosaico": "2005-2009",
+      "anos_periodo": "2008,2009",
+      "sexo": "1"
+    }
+  ]
+}

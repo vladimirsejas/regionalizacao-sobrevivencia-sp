@@ -11,3 +11,10 @@ data/processed/*
 !data/processed/.gitkeep
 outputs/*
 !outputs/.gitkeep
+*.egg-info/
+
+# Resultados e auditorias versionados
+!data/raw/cib84_2025_municipios.csv
+!data/processed/e0_municipal_SP_2008-2024_sexo*.csv
+!data/processed/metadados_e0_SP_2008-2024_sexo*.json
+!outputs/auditoria_e0_SP_2008-2024_sexo*.json
