@@ -53,4 +53,12 @@ Em 14/12/2026: a esperança de vida municipal de 2008–2024 foi calculada para 
 
 ## Vizinhança municipal
 
-Etapa `scripts/06_vizinhanca.py`, a partir da malha municipal do IBGE 2025 (`data/raw/SP_Municipios_2025.zip`, SHA-256 `3ea8041f69e10e68045ff1275616f01673d94019d8105a00212354b80a067c3c`, não versionada). São vizinhos os municípios que compartilham um segmento de divisa: 1.779 pares. Apenas Ilhabela não tem vizinho por terra, o que também torna descontígua a Região de Saúde Litoral Norte. A regra para esse caso ainda não foi fixada.
+Etapa `scripts/06_vizinhanca.py`, a partir da malha municipal do IBGE 2025 (`data/raw/SP_Municipios_2025.zip`, SHA-256 `3ea8041f69e10e68045ff1275616f01673d94019d8105a00212354b80a067c3c`, não versionada). São vizinhos os municípios que compartilham um segmento de divisa: 1.779 pares. Apenas Ilhabela não tem vizinho por terra, o que também torna descontígua a Região de Saúde Litoral Norte.
+
+## Regras do sorteio e da comparação (fixadas em 14/12/2026, antes de qualquer resultado)
+
+1. Ilhabela é ligada a São Sebastião (travessia por balsa); é o único par acrescentado à vizinhança terrestre.
+2. Medida principal: proporção da variância municipal de e0 entre regiões, ponderada por pessoas-ano. Análise secundária: peso igual por município.
+3. São Paulo forma sozinha uma região em todos os mapas, como no oficial. Nas outras 61 regiões, a população da k-ésima menor região de cada mapa sorteado fica a no máximo 25% da k-ésima menor região oficial.
+
+O limite de 25% é uma escolha do pesquisador, proposta durante a preparação do estudo; não deriva de norma.
