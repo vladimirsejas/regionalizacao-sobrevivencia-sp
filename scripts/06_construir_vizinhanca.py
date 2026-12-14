@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 import geopandas as gpd
+import pandas as pd
 
 from regionalizacao.vizinhanca import construir_grafo_vizinhanca
 
@@ -29,6 +30,15 @@ def main():
     malha["codigo_ibge_7"] = (
         malha[args.codigo].astype(str).str.replace(r"\\.0+$", "", regex=True).str.zfill(7)
     )
+    referencia = pd.read_csv(ROOT / "data/raw/cib84_2025_municipios.csv", dtype=str)
+    codigos_malha = set(malha["codigo_ibge_7"])
+    codigos_cib = set(referencia["codigo_ibge_7"].astype(str).str.zfill(7))
+    if codigos_malha != codigos_cib or len(malha) != 645:
+        raise SystemExit(
+            "A malha não coincide exatamente com os 645 municípios da matriz CIB 84/2025. "
+            f"Faltantes={sorted(codigos_cib-codigos_malha)[:10]}; "
+            f"extras={sorted(codigos_malha-codigos_cib)[:10]}."
+        )
     grafo, diagnostico = construir_grafo_vizinhanca(
         malha, coluna_codigo="codigo_ibge_7", tipo=args.tipo, tolerancia=args.tolerancia
     )
