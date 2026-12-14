@@ -28,7 +28,7 @@ def main():
         )
     malha = gpd.read_file(args.malha)
     malha["codigo_ibge_7"] = (
-        malha[args.codigo].astype(str).str.replace(r"\\.0+$", "", regex=True).str.zfill(7)
+        malha[args.codigo].astype(str).str.replace(r"\.0+$", "", regex=True).str.zfill(7)
     )
     referencia = pd.read_csv(ROOT / "data/raw/cib84_2025_municipios.csv", dtype=str)
     codigos_malha = set(malha["codigo_ibge_7"])
