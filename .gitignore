@@ -18,3 +18,4 @@ outputs/*
 !data/processed/e0_municipal_SP_2008-2024_sexo*.csv
 !data/processed/metadados_e0_SP_2008-2024_sexo*.json
 !outputs/auditoria_e0_SP_2008-2024_sexo*.json
+!data/raw/vizinhanca_municipal_SP.csv

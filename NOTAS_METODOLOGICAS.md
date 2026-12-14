@@ -43,6 +43,14 @@ A esperança de vida municipal não mede diretamente oferta, acesso, qualidade o
 
 A série solicitada para esta etapa é 2008–2024, sem incluir 2025. Como o Mosaico-SUS trabalha com janelas predefinidas, 2008–2009 será identificado como janela parcial (dois anos) e não será apresentado como 2005–2009 completo. As janelas subsequentes são 2010–2014, 2015–2019, 2020–2021 e 2022–2024. O período pandêmico permanece na série e é identificado separadamente pelo próprio Mosaico-SUS.
 
+## Municípios sem estimativa
+
+Regra fixada pelo pesquisador em 14/12/2026, antes de qualquer comparação: em cada sexo e período, a estatística usa somente os municípios com e0 calculada, o mesmo conjunto na partição oficial e em todas as alternativas, sem imputação. Os 645 municípios continuam na formação dos mapas.
+
 ## Estado
 
-Em 14/12/2026: a esperança de vida municipal de 2008–2024 foi calculada para os dois sexos (Mosaico-SUS 0.12.2) e auditada; a matriz do Anexo I da CIB nº 84/2025 foi transcrita e validada. Estão pendentes a regra para municípios sem estimativa, a confirmação da ponderação principal, a definição da vizinhança, o sorteio dos mapas e a comparação. Não há resultado empírico comparativo.
+Em 14/12/2026: a esperança de vida municipal de 2008–2024 foi calculada para os dois sexos (Mosaico-SUS 0.12.2) e auditada; a matriz do Anexo I da CIB nº 84/2025 foi transcrita e validada. Estão pendentes a confirmação da ponderação principal, a definição da vizinhança, o sorteio dos mapas e a comparação. Não há resultado empírico comparativo.
+
+## Vizinhança municipal
+
+Etapa `scripts/06_vizinhanca.py`, a partir da malha municipal do IBGE 2025 (`data/raw/SP_Municipios_2025.zip`, SHA-256 `3ea8041f69e10e68045ff1275616f01673d94019d8105a00212354b80a067c3c`, não versionada). São vizinhos os municípios que compartilham um segmento de divisa: 1.779 pares. Apenas Ilhabela não tem vizinho por terra, o que também torna descontígua a Região de Saúde Litoral Norte. A regra para esse caso ainda não foi fixada.
