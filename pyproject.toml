@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "regionalizacao-sobrevivencia-sp"
+version = "0.1.0"
+description = "Comparação das Regiões de Saúde de São Paulo com partições territoriais aleatórias contíguas"
+requires-python = ">=3.11,<3.13"
+dependencies = ["pandas>=2.1", "openpyxl>=3.1", "geopandas>=0.14", "networkx>=3.2", "numpy>=1.26", "scipy>=1.11", "pyarrow>=14", "requests>=2.31"]
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.4"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

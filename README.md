@@ -1,0 +1,53 @@
+# Regionalização e desigualdades de sobrevivência em São Paulo
+
+Pesquisa de Vladimir Queiroz Sejas (Fatec Rio Claro Prof. Álvares Gracioli). Projeto em andamento: **ainda não há resultados**.
+
+## Pergunta
+
+As 62 Regiões de Saúde de São Paulo separam as desigualdades de sobrevivência entre os municípios melhor do que mapas alternativos sorteados, contíguos e comparáveis em população?
+
+O estudo não avalia qualidade, acesso ou eficiência dos serviços, nem afirma causalidade.
+
+## Situação
+
+| Etapa | Situação |
+|---|---|
+| 1. Esperança de vida dos 645 municípios, por sexo | Script pronto; falta rodar |
+| 2. Lista oficial das 62 Regiões de Saúde (CIB nº 84/2025) | Validador pronto; falta transcrever a lista |
+| 3. 1.000 mapas sorteados | Falta programar |
+| 4. Comparação estatística | Funções prontas; falta aplicar |
+| 5. Análise sem a capital | Depois das etapas anteriores |
+
+## Como calcular a esperança de vida (Windows, PowerShell)
+
+Na pasta do projeto:
+
+```powershell
+py -3.12 -m pip install --force-reinstall --no-deps https://github.com/vladimirsejas/mosaico-sus/archive/refs/heads/main.zip
+py -3.12 -m pip install pandas numpy
+py -3.12 scripts/03_calcular_e0_sp_ambos.py
+```
+
+Os dados vêm do DATASUS e a primeira execução pode demorar bastante. Os arquivos saem em `data/processed/`, um CSV e um arquivo de metadados por sexo.
+
+Depois, a auditoria de cada sexo:
+
+```powershell
+py -3.12 scripts/05_auditar_e0_municipal.py --entrada data/processed/e0_municipal_SP_2008-2024_sexo1.csv --saida outputs/auditoria_sexo1.json
+py -3.12 scripts/05_auditar_e0_municipal.py --entrada data/processed/e0_municipal_SP_2008-2024_sexo2.csv --saida outputs/auditoria_sexo2.json
+```
+
+## O que os números querem dizer
+
+- **Períodos:** 2008–2009 (parcial), 2010–2014, 2015–2019, 2020–2021 (pandemia) e 2022–2024.
+- **Município pequeno:** com menos de 100 óbitos ou 1.000 pessoas-ano, a esperança de vida fica em branco. Não se preenche por estimativa própria.
+- **Município ignorado:** óbitos sem cidade informada ficam fora das linhas municipais e são contados nos metadados (`reconciliacao_obitos`).
+
+## Pastas
+
+- `scripts/`: etapas, na ordem dos números. `02` confere o mapa do SAD-REG, que é apenas um complemento e não é a divisão oficial.
+- `src/regionalizacao/`: funções usadas pelos scripts.
+- `data/raw/`: lista dos municípios (IBGE) e fonte oficial das Regiões de Saúde.
+- `tests/`: testes automáticos (`py -3.12 -m pytest -q`).
+
+Detalhes do método em [NOTAS_METODOLOGICAS.md](NOTAS_METODOLOGICAS.md).

@@ -1,0 +1,48 @@
+# Protocolo metodológico — versão de trabalho
+
+## Pergunta
+
+As 62 Regiões de Saúde de São Paulo separam as desigualdades de sobrevivência entre os municípios melhor do que mapas sorteados?
+
+## Ideia do teste
+
+O computador produzirá muitas partições alternativas dos 645 municípios em exatamente 62 grupos. Os municípios de cada grupo deverão ser contíguos; os grupos não poderão se sobrepor; todos os municípios deverão estar alocados. As partições serão sorteadas sem usar o desfecho de sobrevivência e deverão apresentar distribuição populacional comparável à partição oficial.
+
+Para cada partição será calculada a mesma estatística de separação entre grupos. O valor da partição oficial será localizado na distribuição dos valores obtidos nos mapas sorteados. A inferência será condicional ao algoritmo e às restrições de sorteio, não uma prova universal de superioridade administrativa.
+
+## Desfecho
+
+Esperança de vida ao nascer municipal (e0), calculada pelo Mosaico-SUS a partir de SIM, POPSVS e CADMUN, por sexo e período, para a série solicitada de 2008 a 2024. Na versão 0.12.2, o Mosaico organiza os dados em janelas fixas: 2000–2004, 2005–2009, 2010–2014, 2015–2019, 2020–2021 e 2022–2024. Assim, a extração 2008–2024 inclui 2008–2009 como janela parcial da janela nativa 2005–2009; as demais janelas são completas. A saída deve preservar os anos efetivamente usados e o indicador de completude. O Mosaico calcula intervalos de 95% por simulação de Poisson, condicionais às pessoas-ano observadas, e suprime e0 quando há menos de 100 óbitos ou menos de 1.000 pessoas-ano. A cobertura, a supressão e a instabilidade municipal serão auditadas antes de fixar a amostra analítica.
+
+Óbitos com município de residência ignorado (código 350000 no CADMUN) não entram nas linhas municipais. O script 03 os conta pela diferença entre o total do estado e a soma dos municípios, por período e sexo, e grava o número e o percentual nos metadados (`reconciliacao_obitos`). Eles devem ser informados no manuscrito.
+
+## Estatística
+
+A estatística inicial é a proporção da variância municipal de e0 atribuível às diferenças entre os grupos, distinguindo ponderação igual por município e ponderação populacional. A medida principal e sua direção devem ser fixadas antes da comparação final. Não interpretar maior variância entre regiões como melhor desempenho do SUS: significa apenas maior separação estatística da variável estudada.
+
+## Sorteio dos mapas
+
+Restrições mínimas: 645 municípios; exatamente 62 grupos; contiguidade de cada grupo; partição completa, sem duplicação; nenhuma utilização do desfecho na geração; semelhança explícita à distribuição populacional oficial. Registrar algoritmo, semente, tentativas, mapas aceitos/rejeitados e diversidade entre mapas. A meta inicial de 1.000 mapas é operacional e deverá ser avaliada quanto à taxa de aceitação, diversidade e estabilidade da cauda Monte Carlo.
+
+A distribuição de tamanhos populacionais é essencial: regiões muito desiguais podem alterar a variância entre grupos. A semelhança populacional não deve ser presumida apenas pelo mesmo número de regiões.
+
+## Sensibilidade da capital
+
+Executar análise com e sem o município de São Paulo. A versão sem a capital exige regra explícita para reconstruir a partição e o sorteio, preservando conectividade e comparabilidade; não basta apagar a observação e manter grupos vazios ou desconexos.
+
+## Fontes e limites
+
+- Partição oficial: Anexo I da Deliberação CIB nº 84/2025, a validar por código IBGE.
+- Sobrevivência: Mosaico-SUS, com auditoria de cobertura, estabilidade e intervalos.
+- Geometria: malha municipal oficial compatível com os códigos e limites do período escolhido.
+- SAD-REG: ferramenta complementar; suas soluções não são mapas aleatórios nem substituem a partição oficial.
+
+A esperança de vida municipal não mede diretamente oferta, acesso, qualidade ou desempenho assistencial e não permite inferir causalidade. A associação com o SUS decorre do objeto institucional — as Regiões de Saúde como recorte de planejamento — e precisa ser explicitada no manuscrito sem exagero.
+
+## Janela temporal da execução
+
+A série solicitada para esta etapa é 2008–2024, sem incluir 2025. Como o Mosaico-SUS trabalha com janelas predefinidas, 2008–2009 será identificado como janela parcial (dois anos) e não será apresentado como 2005–2009 completo. As janelas subsequentes são 2010–2014, 2015–2019, 2020–2021 e 2022–2024. O período pandêmico permanece na série e é identificado separadamente pelo próprio Mosaico-SUS.
+
+## Estado
+
+O script de cálculo foi ajustado para solicitar 2008–2024 e preservar explicitamente a janela inicial parcial. Os valores municipais reais ainda não foram calculados nesta sessão; a execução depende do ambiente Windows com acesso ao FTP e Mosaico-SUS instalado. A partição oficial a partir do Anexo I da CIB nº 84/2025 ainda não foi validada e mapas sorteados ainda não foram gerados. Nenhum resultado empírico comparativo está disponível.

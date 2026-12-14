@@ -1,0 +1,646 @@
+﻿codigo_ibge_7,codigo_ibge_6,municipio,codigo_micro_ibge,microrregiao_ibge,codigo_rgi,regiao_geografica_imediata_2017,codigo_rgi_intermediaria,regiao_geografica_intermediaria_2017
+3500105,350010,Adamantina,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3500204,350020,Adolfo,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3500303,350030,Aguaí,35029,Pirassununga,350044,São João da Boa Vista,3510,Campinas
+3500402,350040,Águas da Prata,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3500501,350050,Águas de Lindóia,35033,Amparo,350048,Amparo,3510,Campinas
+3500550,350055,Águas de Santa Bárbara,35022,Avaré,350007,Avaré,3502,Sorocaba
+3500600,350060,Águas de São Pedro,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3500709,350070,Agudos,35020,Bauru,350009,Bauru,3503,Bauru
+3500758,350075,Alambari,35042,Itapetininga,350006,Itapetininga,3502,Sorocaba
+3500808,350080,Alfredo Marcondes,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3500907,350090,Altair,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3501004,350100,Altinópolis,35015,Batatais,350031,Ribeirão Preto,3508,Ribeirão Preto
+3501103,350110,Alto Alegre,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3501152,350115,Alumínio,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3501202,350120,Álvares Florence,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3501301,350130,Álvares Machado,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3501400,350140,Álvaro de Carvalho,35038,Marília,350013,Marília,3504,Marília
+3501509,350150,Alvinlândia,35038,Marília,350013,Marília,3504,Marília
+3501608,350160,Americana,35032,Campinas,350038,Campinas,3510,Campinas
+3501707,350170,Américo Brasiliense,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3501806,350180,Américo de Campos,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3501905,350190,Amparo,35033,Amparo,350048,Amparo,3510,Campinas
+3502002,350200,Analândia,35025,São Carlos,350046,Rio Claro,3510,Campinas
+3502101,350210,Andradina,35016,Andradina,350024,Andradina,3506,Araçatuba
+3502200,350220,Angatuba,35042,Itapetininga,350006,Itapetininga,3502,Sorocaba
+3502309,350230,Anhembi,35023,Botucatu,350011,Botucatu,3503,Bauru
+3502408,350240,Anhumas,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3502507,350250,Aparecida,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3502606,350260,Aparecida d'Oeste,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3502705,350270,Apiaí,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3502754,350275,Araçariguama,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3502804,350280,Araçatuba,35017,Araçatuba,350022,Araçatuba,3506,Araçatuba
+3502903,350290,Araçoiaba da Serra,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3503000,350300,Aramina,35011,Ituverava,350035,Ituverava,3508,Ribeirão Preto
+3503109,350310,Arandu,35022,Avaré,350007,Avaré,3502,Sorocaba
+3503158,350315,Arapeí,35052,Bananal,350053,Cruzeiro,3511,São José dos Campos
+3503208,350320,Araraquara,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3503307,350330,Araras,35027,Limeira,350045,Araras,3510,Campinas
+3503356,350335,Arco-Íris,35037,Tupã,350016,Tupã,3504,Marília
+3503406,350340,Arealva,35020,Bauru,350009,Bauru,3503,Bauru
+3503505,350350,Areias,35052,Bananal,350053,Cruzeiro,3511,São José dos Campos
+3503604,350360,Areiópolis,35020,Bauru,350011,Botucatu,3503,Bauru
+3503703,350370,Ariranha,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3503802,350380,Artur Nogueira,35031,Mogi Mirim,350038,Campinas,3510,Campinas
+3503901,350390,Arujá,35059,Guarulhos,350001,São Paulo,3501,São Paulo
+3503950,350395,Aspásia,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3504008,350400,Assis,35039,Assis,350014,Assis,3504,Marília
+3504107,350410,Atibaia,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3504206,350420,Auriflama,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3504305,350430,Avaí,35020,Bauru,350009,Bauru,3503,Bauru
+3504404,350440,Avanhandava,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3504503,350450,Avaré,35022,Avaré,350007,Avaré,3502,Sorocaba
+3504602,350460,Bady Bassitt,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3504701,350470,Balbinos,35020,Bauru,350009,Bauru,3503,Bauru
+3504800,350480,Bálsamo,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3504909,350490,Bananal,35052,Bananal,350053,Cruzeiro,3511,São José dos Campos
+3505005,350500,Barão de Antonina,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3505104,350510,Barbosa,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3505203,350520,Bariri,35021,Jaú,350010,Jaú,3503,Bauru
+3505302,350530,Barra Bonita,35021,Jaú,350010,Jaú,3503,Bauru
+3505351,350535,Barra do Chapéu,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3505401,350540,Barra do Turvo,35055,Registro,350005,Registro,3502,Sorocaba
+3505500,350550,Barretos,35009,Barretos,350032,Barretos,3508,Ribeirão Preto
+3505609,350560,Barrinha,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3505708,350570,Barueri,35057,Osasco,350001,São Paulo,3501,São Paulo
+3505807,350580,Bastos,35037,Tupã,350016,Tupã,3504,Marília
+3505906,350590,Batatais,35015,Batatais,350031,Ribeirão Preto,3508,Ribeirão Preto
+3506003,350600,Bauru,35020,Bauru,350009,Bauru,3503,Bauru
+3506102,350610,Bebedouro,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3506201,350620,Bento de Abreu,35017,Araçatuba,350022,Araçatuba,3506,Araçatuba
+3506300,350630,Bernardino de Campos,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3506359,350635,Bertioga,35063,Santos,350002,Santos,3501,São Paulo
+3506409,350640,Bilac,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3506508,350650,Birigui,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3506607,350660,Biritiba Mirim,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3506706,350670,Boa Esperança do Sul,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3506805,350680,Bocaina,35021,Jaú,350010,Jaú,3503,Bauru
+3506904,350690,Bofete,35023,Botucatu,350011,Botucatu,3503,Bauru
+3507001,350700,Boituva,35043,Tatuí,350003,Sorocaba,3502,Sorocaba
+3507100,350710,Bom Jesus dos Perdões,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3507159,350715,Bom Sucesso de Itararé,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3507209,350720,Borá,35039,Assis,350014,Assis,3504,Marília
+3507308,350730,Boracéia,35021,Jaú,350010,Jaú,3503,Bauru
+3507407,350740,Borborema,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3507456,350745,Borebi,35020,Bauru,350009,Bauru,3503,Bauru
+3507506,350750,Botucatu,35023,Botucatu,350011,Botucatu,3503,Bauru
+3507605,350760,Bragança Paulista,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3507704,350770,Braúna,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3507753,350775,Brejo Alegre,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3507803,350780,Brodowski,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3507902,350790,Brotas,35026,Rio Claro,350010,Jaú,3503,Bauru
+3508009,350800,Buri,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3508108,350810,Buritama,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3508207,350820,Buritizal,35011,Ituverava,350035,Ituverava,3508,Ribeirão Preto
+3508306,350830,Cabrália Paulista,35020,Bauru,350009,Bauru,3503,Bauru
+3508405,350840,Cabreúva,35046,Sorocaba,350039,Jundiaí,3510,Campinas
+3508504,350850,Caçapava,35050,São José dos Campos,350049,São José dos Campos,3511,São José dos Campos
+3508603,350860,Cachoeira Paulista,35051,Guaratinguetá,350053,Cruzeiro,3511,São José dos Campos
+3508702,350870,Caconde,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3508801,350880,Cafelândia,35019,Lins,350012,Lins,3503,Bauru
+3508900,350890,Caiabu,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3509007,350900,Caieiras,35058,Franco da Rocha,350001,São Paulo,3501,São Paulo
+3509106,350910,Caiuá,35036,Presidente Prudente,350021,Presidente Epitácio-Presidente Venceslau,3505,Presidente Prudente
+3509205,350920,Cajamar,35057,Osasco,350001,São Paulo,3501,São Paulo
+3509254,350925,Cajati,35055,Registro,350005,Registro,3502,Sorocaba
+3509304,350930,Cajobi,35005,Catanduva,350032,Barretos,3508,Ribeirão Preto
+3509403,350940,Cajuru,35015,Batatais,350031,Ribeirão Preto,3508,Ribeirão Preto
+3509452,350945,Campina do Monte Alegre,35042,Itapetininga,350006,Itapetininga,3502,Sorocaba
+3509502,350950,Campinas,35032,Campinas,350038,Campinas,3510,Campinas
+3509601,350960,Campo Limpo Paulista,35047,Jundiaí,350039,Jundiaí,3510,Campinas
+3509700,350970,Campos do Jordão,35049,Campos do Jordão,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3509809,350980,Campos Novos Paulista,35039,Assis,350013,Marília,3504,Marília
+3509908,350990,Cananéia,35055,Registro,350005,Registro,3502,Sorocaba
+3509957,350995,Canas,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3510005,351000,Cândido Mota,35039,Assis,350014,Assis,3504,Marília
+3510104,351010,Cândido Rodrigues,35013,Jaboticabal,350036,Araraquara,3509,Araraquara
+3510153,351015,Canitar,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3510203,351020,Capão Bonito,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3510302,351030,Capela do Alto,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3510401,351040,Capivari,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3510500,351050,Caraguatatuba,35054,Caraguatatuba,350051,Caraguatatuba - Ubatuba - São Sebastião,3511,São José dos Campos
+3510609,351060,Carapicuíba,35057,Osasco,350001,São Paulo,3501,São Paulo
+3510708,351070,Cardoso,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3510807,351080,Casa Branca,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3510906,351090,Cássia dos Coqueiros,35015,Batatais,350031,Ribeirão Preto,3508,Ribeirão Preto
+3511003,351100,Castilho,35016,Andradina,350024,Andradina,3506,Araçatuba
+3511102,351110,Catanduva,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3511201,351120,Catiguá,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3511300,351130,Cedral,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3511409,351140,Cerqueira César,35022,Avaré,350007,Avaré,3502,Sorocaba
+3511508,351150,Cerquilho,35043,Tatuí,350003,Sorocaba,3502,Sorocaba
+3511607,351160,Cesário Lange,35043,Tatuí,350008,Tatuí,3502,Sorocaba
+3511706,351170,Charqueada,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3511904,351190,Clementina,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3512001,351200,Colina,35009,Barretos,350032,Barretos,3508,Ribeirão Preto
+3512100,351210,Colômbia,35009,Barretos,350032,Barretos,3508,Ribeirão Preto
+3512209,351220,Conchal,35027,Limeira,350045,Araras,3510,Campinas
+3512308,351230,Conchas,35023,Botucatu,350011,Botucatu,3503,Bauru
+3512407,351240,Cordeirópolis,35027,Limeira,350042,Limeira,3510,Campinas
+3512506,351250,Coroados,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3512605,351260,Coronel Macedo,35041,Itapeva,350007,Avaré,3502,Sorocaba
+3512704,351270,Corumbataí,35026,Rio Claro,350046,Rio Claro,3510,Campinas
+3512803,351280,Cosmópolis,35032,Campinas,350038,Campinas,3510,Campinas
+3512902,351290,Cosmorama,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3513009,351300,Cotia,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3513108,351310,Cravinhos,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3513207,351320,Cristais Paulista,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3513306,351330,Cruzália,35039,Assis,350014,Assis,3504,Marília
+3513405,351340,Cruzeiro,35051,Guaratinguetá,350053,Cruzeiro,3511,São José dos Campos
+3513504,351350,Cubatão,35063,Santos,350002,Santos,3501,São Paulo
+3513603,351360,Cunha,35053,Paraibuna/Paraitinga,350052,Guaratinguetá,3511,São José dos Campos
+3513702,351370,Descalvado,35025,São Carlos,350037,São Carlos,3509,Araraquara
+3513801,351380,Diadema,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3513850,351385,Dirce Reis,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3513900,351390,Divinolândia,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3514007,351400,Dobrada,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3514106,351410,Dois Córregos,35021,Jaú,350010,Jaú,3503,Bauru
+3514205,351420,Dolcinópolis,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3514304,351430,Dourado,35025,São Carlos,350037,São Carlos,3509,Araraquara
+3514403,351440,Dracena,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3514502,351450,Duartina,35020,Bauru,350009,Bauru,3503,Bauru
+3514601,351460,Dumont,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3514700,351470,Echaporã,35038,Marília,350013,Marília,3504,Marília
+3514809,351480,Eldorado,35055,Registro,350005,Registro,3502,Sorocaba
+3514908,351490,Elias Fausto,35032,Campinas,350038,Campinas,3510,Campinas
+3514924,351492,Elisiário,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3514957,351495,Embaúba,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3515004,351500,Embu das Artes,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3515103,351510,Embu-Guaçu,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3515129,351512,Emilianópolis,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3515152,351515,Engenheiro Coelho,35031,Mogi Mirim,350042,Limeira,3510,Campinas
+3515186,351518,Espírito Santo do Pinhal,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3515194,351519,Espírito Santo do Turvo,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3515202,351520,Estrela d'Oeste,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3515301,351530,Estrela do Norte,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3515350,351535,Euclides da Cunha Paulista,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3515400,351540,Fartura,35040,Ourinhos,350017,Piraju,3504,Marília
+3515509,351550,Fernandópolis,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3515608,351560,Fernando Prestes,35013,Jaboticabal,350026,Catanduva,3507,São José do Rio Preto
+3515657,351565,Fernão,35038,Marília,350013,Marília,3504,Marília
+3515707,351570,Ferraz de Vasconcelos,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3515806,351580,Flora Rica,35035,Adamantina,350020,Dracena,3505,Presidente Prudente
+3515905,351590,Floreal,35006,Auriflama,350027,Votuporanga,3507,São José do Rio Preto
+3516002,351600,Flórida Paulista,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3516101,351610,Florínea,35039,Assis,350014,Assis,3504,Marília
+3516200,351620,Franca,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3516309,351630,Francisco Morato,35058,Franco da Rocha,350001,São Paulo,3501,São Paulo
+3516408,351640,Franco da Rocha,35058,Franco da Rocha,350001,São Paulo,3501,São Paulo
+3516507,351650,Gabriel Monteiro,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3516606,351660,Gália,35038,Marília,350013,Marília,3504,Marília
+3516705,351670,Garça,35038,Marília,350013,Marília,3504,Marília
+3516804,351680,Gastão Vidigal,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3516853,351685,Gavião Peixoto,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3516903,351690,General Salgado,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3517000,351700,Getulina,35019,Lins,350013,Marília,3504,Marília
+3517109,351710,Glicério,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3517208,351720,Guaiçara,35019,Lins,350012,Lins,3503,Bauru
+3517307,351730,Guaimbê,35019,Lins,350013,Marília,3504,Marília
+3517406,351740,Guaíra,35010,São Joaquim da Barra,350032,Barretos,3508,Ribeirão Preto
+3517505,351750,Guapiaçu,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3517604,351760,Guapiara,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3517703,351770,Guará,35011,Ituverava,350035,Ituverava,3508,Ribeirão Preto
+3517802,351780,Guaraçaí,35016,Andradina,350024,Andradina,3506,Araçatuba
+3517901,351790,Guaraci,35004,São José do Rio Preto,350032,Barretos,3508,Ribeirão Preto
+3518008,351800,Guarani d'Oeste,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3518107,351810,Guarantã,35020,Bauru,350012,Lins,3503,Bauru
+3518206,351820,Guararapes,35017,Araçatuba,350022,Araçatuba,3506,Araçatuba
+3518305,351830,Guararema,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3518404,351840,Guaratinguetá,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3518503,351850,Guareí,35042,Itapetininga,350006,Itapetininga,3502,Sorocaba
+3518602,351860,Guariba,35013,Jaboticabal,350031,Ribeirão Preto,3508,Ribeirão Preto
+3518701,351870,Guarujá,35063,Santos,350002,Santos,3501,São Paulo
+3518800,351880,Guarulhos,35059,Guarulhos,350001,São Paulo,3501,São Paulo
+3518859,351885,Guatapará,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3518909,351890,Guzolândia,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3519006,351900,Herculândia,35037,Tupã,350016,Tupã,3504,Marília
+3519055,351905,Holambra,35032,Campinas,350038,Campinas,3510,Campinas
+3519071,351907,Hortolândia,35032,Campinas,350038,Campinas,3510,Campinas
+3519105,351910,Iacanga,35020,Bauru,350009,Bauru,3503,Bauru
+3519204,351920,Iacri,35037,Tupã,350016,Tupã,3504,Marília
+3519253,351925,Iaras,35022,Avaré,350007,Avaré,3502,Sorocaba
+3519303,351930,Ibaté,35025,São Carlos,350037,São Carlos,3509,Araraquara
+3519402,351940,Ibirá,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3519501,351950,Ibirarema,35039,Assis,350015,Ourinhos,3504,Marília
+3519600,351960,Ibitinga,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3519709,351970,Ibiúna,35045,Piedade,350003,Sorocaba,3502,Sorocaba
+3519808,351980,Icém,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3519907,351990,Iepê,35039,Assis,350018,Presidente Prudente,3505,Presidente Prudente
+3520004,352000,Igaraçu do Tietê,35021,Jaú,350010,Jaú,3503,Bauru
+3520103,352010,Igarapava,35011,Ituverava,350035,Ituverava,3508,Ribeirão Preto
+3520202,352020,Igaratá,35050,São José dos Campos,350049,São José dos Campos,3511,São José dos Campos
+3520301,352030,Iguape,35055,Registro,350005,Registro,3502,Sorocaba
+3520400,352040,Ilhabela,35054,Caraguatatuba,350051,Caraguatatuba - Ubatuba - São Sebastião,3511,São José dos Campos
+3520426,352042,Ilha Comprida,35055,Registro,350005,Registro,3502,Sorocaba
+3520442,352044,Ilha Solteira,35016,Andradina,350024,Andradina,3506,Araçatuba
+3520509,352050,Indaiatuba,35032,Campinas,350038,Campinas,3510,Campinas
+3520608,352060,Indiana,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3520707,352070,Indiaporã,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3520806,352080,Inúbia Paulista,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3520905,352090,Ipaussu,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3521002,352100,Iperó,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3521101,352110,Ipeúna,35026,Rio Claro,350046,Rio Claro,3510,Campinas
+3521150,352115,Ipiguá,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3521200,352120,Iporanga,35044,Capão Bonito,350005,Registro,3502,Sorocaba
+3521309,352130,Ipuã,35010,São Joaquim da Barra,350034,São Joaquim da Barra ¿ Orlândia,3508,Ribeirão Preto
+3521408,352140,Iracemápolis,35027,Limeira,350042,Limeira,3510,Campinas
+3521507,352150,Irapuã,35008,Novo Horizonte,350025,São José do Rio Preto,3507,São José do Rio Preto
+3521606,352160,Irapuru,35035,Adamantina,350020,Dracena,3505,Presidente Prudente
+3521705,352170,Itaberá,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3521804,352180,Itaí,35022,Avaré,350007,Avaré,3502,Sorocaba
+3521903,352190,Itajobi,35008,Novo Horizonte,350026,Catanduva,3507,São José do Rio Preto
+3522000,352200,Itaju,35021,Jaú,350010,Jaú,3503,Bauru
+3522109,352210,Itanhaém,35056,Itanhaém,350002,Santos,3501,São Paulo
+3522158,352215,Itaoca,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3522208,352220,Itapecerica da Serra,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3522307,352230,Itapetininga,35042,Itapetininga,350006,Itapetininga,3502,Sorocaba
+3522406,352240,Itapeva,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3522505,352250,Itapevi,35057,Osasco,350001,São Paulo,3501,São Paulo
+3522604,352260,Itapira,35031,Mogi Mirim,350043,Mogi Guaçu,3510,Campinas
+3522653,352265,Itapirapuã Paulista,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3522703,352270,Itápolis,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3522802,352280,Itaporanga,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3522901,352290,Itapuí,35021,Jaú,350010,Jaú,3503,Bauru
+3523008,352300,Itapura,35016,Andradina,350024,Andradina,3506,Araçatuba
+3523107,352310,Itaquaquecetuba,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3523206,352320,Itararé,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3523305,352330,Itariri,35056,Itanhaém,350002,Santos,3501,São Paulo
+3523404,352340,Itatiba,35048,Bragança Paulista,350039,Jundiaí,3510,Campinas
+3523503,352350,Itatinga,35022,Avaré,350011,Botucatu,3503,Bauru
+3523602,352360,Itirapina,35026,Rio Claro,350037,São Carlos,3509,Araraquara
+3523701,352370,Itirapuã,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3523800,352380,Itobi,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3523909,352390,Itu,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3524006,352400,Itupeva,35047,Jundiaí,350039,Jundiaí,3510,Campinas
+3524105,352410,Ituverava,35011,Ituverava,350035,Ituverava,3508,Ribeirão Preto
+3524204,352420,Jaborandi,35010,São Joaquim da Barra,350032,Barretos,3508,Ribeirão Preto
+3524303,352430,Jaboticabal,35013,Jaboticabal,350031,Ribeirão Preto,3508,Ribeirão Preto
+3524402,352440,Jacareí,35050,São José dos Campos,350049,São José dos Campos,3511,São José dos Campos
+3524501,352450,Jaci,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3524600,352460,Jacupiranga,35055,Registro,350005,Registro,3502,Sorocaba
+3524709,352470,Jaguariúna,35032,Campinas,350038,Campinas,3510,Campinas
+3524808,352480,Jales,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3524907,352490,Jambeiro,35053,Paraibuna/Paraitinga,350049,São José dos Campos,3511,São José dos Campos
+3525003,352500,Jandira,35057,Osasco,350001,São Paulo,3501,São Paulo
+3525102,352510,Jardinópolis,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3525201,352520,Jarinu,35048,Bragança Paulista,350039,Jundiaí,3510,Campinas
+3525300,352530,Jaú,35021,Jaú,350010,Jaú,3503,Bauru
+3525409,352540,Jeriquara,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3525508,352550,Joanópolis,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3525607,352560,João Ramalho,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3525706,352570,José Bonifácio,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3525805,352580,Júlio Mesquita,35019,Lins,350013,Marília,3504,Marília
+3525854,352585,Jumirim,35028,Piracicaba,350003,Sorocaba,3502,Sorocaba
+3525904,352590,Jundiaí,35047,Jundiaí,350039,Jundiaí,3510,Campinas
+3526001,352600,Junqueirópolis,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3526100,352610,Juquiá,35055,Registro,350005,Registro,3502,Sorocaba
+3526209,352620,Juquitiba,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3526308,352630,Lagoinha,35053,Paraibuna/Paraitinga,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3526407,352640,Laranjal Paulista,35043,Tatuí,350040,Piracicaba,3510,Campinas
+3526506,352650,Lavínia,35017,Araçatuba,350024,Andradina,3506,Araçatuba
+3526605,352660,Lavrinhas,35051,Guaratinguetá,350053,Cruzeiro,3511,São José dos Campos
+3526704,352670,Leme,35027,Limeira,350045,Araras,3510,Campinas
+3526803,352680,Lençóis Paulista,35020,Bauru,350009,Bauru,3503,Bauru
+3526902,352690,Limeira,35027,Limeira,350042,Limeira,3510,Campinas
+3527009,352700,Lindóia,35033,Amparo,350048,Amparo,3510,Campinas
+3527108,352710,Lins,35019,Lins,350012,Lins,3503,Bauru
+3527207,352720,Lorena,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3527256,352725,Lourdes,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3527306,352730,Louveira,35047,Jundiaí,350039,Jundiaí,3510,Campinas
+3527405,352740,Lucélia,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3527504,352750,Lucianópolis,35020,Bauru,350009,Bauru,3503,Bauru
+3527603,352760,Luís Antônio,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3527702,352770,Luiziânia,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3527801,352780,Lupércio,35038,Marília,350013,Marília,3504,Marília
+3527900,352790,Lutécia,35039,Assis,350014,Assis,3504,Marília
+3528007,352800,Macatuba,35021,Jaú,350009,Bauru,3503,Bauru
+3528106,352810,Macaubal,35007,Nhandeara,350025,São José do Rio Preto,3507,São José do Rio Preto
+3528205,352820,Macedônia,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3528304,352830,Magda,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3528403,352840,Mairinque,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3528502,352850,Mairiporã,35058,Franco da Rocha,350001,São Paulo,3501,São Paulo
+3528601,352860,Manduri,35040,Ourinhos,350007,Avaré,3502,Sorocaba
+3528700,352870,Marabá Paulista,35036,Presidente Prudente,350021,Presidente Epitácio-Presidente Venceslau,3505,Presidente Prudente
+3528809,352880,Maracaí,35039,Assis,350014,Assis,3504,Marília
+3528858,352885,Marapoama,35008,Novo Horizonte,350026,Catanduva,3507,São José do Rio Preto
+3528908,352890,Mariápolis,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3529005,352900,Marília,35038,Marília,350013,Marília,3504,Marília
+3529104,352910,Marinópolis,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3529203,352920,Martinópolis,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3529302,352930,Matão,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3529401,352940,Mauá,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3529500,352950,Mendonça,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3529609,352960,Meridiano,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3529658,352965,Mesópolis,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3529708,352970,Miguelópolis,35010,São Joaquim da Barra,350035,Ituverava,3508,Ribeirão Preto
+3529807,352980,Mineiros do Tietê,35021,Jaú,350010,Jaú,3503,Bauru
+3529906,352990,Miracatu,35055,Registro,350005,Registro,3502,Sorocaba
+3530003,353000,Mira Estrela,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3530102,353010,Mirandópolis,35016,Andradina,350024,Andradina,3506,Araçatuba
+3530201,353020,Mirante do Paranapanema,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3530300,353030,Mirassol,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3530409,353040,Mirassolândia,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3530508,353050,Mococa,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3530607,353060,Mogi das Cruzes,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3530706,353070,Mogi Guaçu,35031,Mogi Mirim,350043,Mogi Guaçu,3510,Campinas
+3530805,353080,Mogi Mirim,35031,Mogi Mirim,350043,Mogi Guaçu,3510,Campinas
+3530904,353090,Mombuca,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3531001,353100,Monções,35007,Nhandeara,350022,Araçatuba,3506,Araçatuba
+3531100,353110,Mongaguá,35056,Itanhaém,350002,Santos,3501,São Paulo
+3531209,353120,Monte Alegre do Sul,35033,Amparo,350048,Amparo,3510,Campinas
+3531308,353130,Monte Alto,35013,Jaboticabal,350031,Ribeirão Preto,3508,Ribeirão Preto
+3531407,353140,Monte Aprazível,35007,Nhandeara,350025,São José do Rio Preto,3507,São José do Rio Preto
+3531506,353150,Monte Azul Paulista,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3531605,353160,Monte Castelo,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3531704,353170,Monteiro Lobato,35049,Campos do Jordão,350049,São José dos Campos,3511,São José dos Campos
+3531803,353180,Monte Mor,35032,Campinas,350038,Campinas,3510,Campinas
+3531902,353190,Morro Agudo,35010,São Joaquim da Barra,350034,São Joaquim da Barra ¿ Orlândia,3508,Ribeirão Preto
+3532009,353200,Morungaba,35048,Bragança Paulista,350039,Jundiaí,3510,Campinas
+3532058,353205,Motuca,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3532108,353210,Murutinga do Sul,35016,Andradina,350024,Andradina,3506,Araçatuba
+3532157,353215,Nantes,35039,Assis,350018,Presidente Prudente,3505,Presidente Prudente
+3532207,353220,Narandiba,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3532306,353230,Natividade da Serra,35053,Paraibuna/Paraitinga,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3532405,353240,Nazaré Paulista,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3532504,353250,Neves Paulista,35007,Nhandeara,350025,São José do Rio Preto,3507,São José do Rio Preto
+3532603,353260,Nhandeara,35007,Nhandeara,350027,Votuporanga,3507,São José do Rio Preto
+3532702,353270,Nipoã,35007,Nhandeara,350025,São José do Rio Preto,3507,São José do Rio Preto
+3532801,353280,Nova Aliança,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3532827,353282,Nova Campina,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3532843,353284,Nova Canaã Paulista,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3532868,353286,Nova Castilho,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3532900,353290,Nova Europa,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3533007,353300,Nova Granada,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3533106,353310,Nova Guataporanga,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3533205,353320,Nova Independência,35016,Andradina,350024,Andradina,3506,Araçatuba
+3533254,353325,Novais,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3533304,353330,Nova Luzitânia,35006,Auriflama,350022,Araçatuba,3506,Araçatuba
+3533403,353340,Nova Odessa,35032,Campinas,350038,Campinas,3510,Campinas
+3533502,353350,Novo Horizonte,35008,Novo Horizonte,350025,São José do Rio Preto,3507,São José do Rio Preto
+3533601,353360,Nuporanga,35010,São Joaquim da Barra,350034,São Joaquim da Barra ¿ Orlândia,3508,Ribeirão Preto
+3533700,353370,Ocauçu,35038,Marília,350013,Marília,3504,Marília
+3533809,353380,Óleo,35040,Ourinhos,350007,Avaré,3502,Sorocaba
+3533908,353390,Olímpia,35004,São José do Rio Preto,350032,Barretos,3508,Ribeirão Preto
+3534005,353400,Onda Verde,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3534104,353410,Oriente,35038,Marília,350013,Marília,3504,Marília
+3534203,353420,Orindiúva,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3534302,353430,Orlândia,35010,São Joaquim da Barra,350034,São Joaquim da Barra ¿ Orlândia,3508,Ribeirão Preto
+3534401,353440,Osasco,35057,Osasco,350001,São Paulo,3501,São Paulo
+3534500,353450,Oscar Bressane,35038,Marília,350013,Marília,3504,Marília
+3534609,353460,Osvaldo Cruz,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3534708,353470,Ourinhos,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3534757,353475,Ouroeste,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3534807,353480,Ouro Verde,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3534906,353490,Pacaembu,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3535002,353500,Palestina,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3535101,353510,Palmares Paulista,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3535200,353520,Palmeira d'Oeste,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3535309,353530,Palmital,35039,Assis,350014,Assis,3504,Marília
+3535408,353540,Panorama,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3535507,353550,Paraguaçu Paulista,35039,Assis,350014,Assis,3504,Marília
+3535606,353560,Paraibuna,35053,Paraibuna/Paraitinga,350049,São José dos Campos,3511,São José dos Campos
+3535705,353570,Paraíso,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3535804,353580,Paranapanema,35022,Avaré,350007,Avaré,3502,Sorocaba
+3535903,353590,Paranapuã,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3536000,353600,Parapuã,35035,Adamantina,350016,Tupã,3504,Marília
+3536109,353610,Pardinho,35023,Botucatu,350011,Botucatu,3503,Bauru
+3536208,353620,Pariquera-Açu,35055,Registro,350005,Registro,3502,Sorocaba
+3536257,353625,Parisi,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3536307,353630,Patrocínio Paulista,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3536406,353640,Paulicéia,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3536505,353650,Paulínia,35032,Campinas,350038,Campinas,3510,Campinas
+3536570,353657,Paulistânia,35020,Bauru,350009,Bauru,3503,Bauru
+3536604,353660,Paulo de Faria,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3536703,353670,Pederneiras,35021,Jaú,350009,Bauru,3503,Bauru
+3536802,353680,Pedra Bela,35033,Amparo,350041,Bragança Paulista,3510,Campinas
+3536901,353690,Pedranópolis,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3537008,353700,Pedregulho,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3537107,353710,Pedreira,35032,Campinas,350038,Campinas,3510,Campinas
+3537156,353715,Pedrinhas Paulista,35039,Assis,350014,Assis,3504,Marília
+3537206,353720,Pedro de Toledo,35056,Itanhaém,350002,Santos,3501,São Paulo
+3537305,353730,Penápolis,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3537404,353740,Pereira Barreto,35016,Andradina,350024,Andradina,3506,Araçatuba
+3537503,353750,Pereiras,35043,Tatuí,350008,Tatuí,3502,Sorocaba
+3537602,353760,Peruíbe,35056,Itanhaém,350002,Santos,3501,São Paulo
+3537701,353770,Piacatu,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3537800,353780,Piedade,35045,Piedade,350003,Sorocaba,3502,Sorocaba
+3537909,353790,Pilar do Sul,35045,Piedade,350003,Sorocaba,3502,Sorocaba
+3538006,353800,Pindamonhangaba,35050,São José dos Campos,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3538105,353810,Pindorama,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3538204,353820,Pinhalzinho,35033,Amparo,350041,Bragança Paulista,3510,Campinas
+3538303,353830,Piquerobi,35036,Presidente Prudente,350021,Presidente Epitácio-Presidente Venceslau,3505,Presidente Prudente
+3538501,353850,Piquete,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3538600,353860,Piracaia,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3538709,353870,Piracicaba,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3538808,353880,Piraju,35040,Ourinhos,350017,Piraju,3504,Marília
+3538907,353890,Pirajuí,35020,Bauru,350009,Bauru,3503,Bauru
+3539004,353900,Pirangi,35013,Jaboticabal,350026,Catanduva,3507,São José do Rio Preto
+3539103,353910,Pirapora do Bom Jesus,35057,Osasco,350001,São Paulo,3501,São Paulo
+3539202,353920,Pirapozinho,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3539301,353930,Pirassununga,35029,Pirassununga,350037,São Carlos,3509,Araraquara
+3539400,353940,Piratininga,35020,Bauru,350009,Bauru,3503,Bauru
+3539509,353950,Pitangueiras,35013,Jaboticabal,350031,Ribeirão Preto,3508,Ribeirão Preto
+3539608,353960,Planalto,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3539707,353970,Platina,35039,Assis,350014,Assis,3504,Marília
+3539806,353980,Poá,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3539905,353990,Poloni,35007,Nhandeara,350025,São José do Rio Preto,3507,São José do Rio Preto
+3540002,354000,Pompéia,35038,Marília,350013,Marília,3504,Marília
+3540101,354010,Pongaí,35020,Bauru,350012,Lins,3503,Bauru
+3540200,354020,Pontal,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3540259,354025,Pontalinda,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3540309,354030,Pontes Gestal,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3540408,354040,Populina,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3540507,354050,Porangaba,35043,Tatuí,350008,Tatuí,3502,Sorocaba
+3540606,354060,Porto Feliz,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3540705,354070,Porto Ferreira,35029,Pirassununga,350037,São Carlos,3509,Araraquara
+3540754,354075,Potim,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3540804,354080,Potirendaba,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3540853,354085,Pracinha,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3540903,354090,Pradópolis,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3541000,354100,Praia Grande,35063,Santos,350002,Santos,3501,São Paulo
+3541059,354105,Pratânia,35023,Botucatu,350011,Botucatu,3503,Bauru
+3541109,354110,Presidente Alves,35020,Bauru,350009,Bauru,3503,Bauru
+3541208,354120,Presidente Bernardes,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3541307,354130,Presidente Epitácio,35036,Presidente Prudente,350021,Presidente Epitácio-Presidente Venceslau,3505,Presidente Prudente
+3541406,354140,Presidente Prudente,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3541505,354150,Presidente Venceslau,35036,Presidente Prudente,350021,Presidente Epitácio-Presidente Venceslau,3505,Presidente Prudente
+3541604,354160,Promissão,35019,Lins,350012,Lins,3503,Bauru
+3541653,354165,Quadra,35043,Tatuí,350008,Tatuí,3502,Sorocaba
+3541703,354170,Quatá,35039,Assis,350018,Presidente Prudente,3505,Presidente Prudente
+3541802,354180,Queiroz,35037,Tupã,350016,Tupã,3504,Marília
+3541901,354190,Queluz,35051,Guaratinguetá,350053,Cruzeiro,3511,São José dos Campos
+3542008,354200,Quintana,35037,Tupã,350013,Marília,3504,Marília
+3542107,354210,Rafard,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3542206,354220,Rancharia,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3542305,354230,Redenção da Serra,35053,Paraibuna/Paraitinga,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3542404,354240,Regente Feijó,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3542503,354250,Reginópolis,35020,Bauru,350009,Bauru,3503,Bauru
+3542602,354260,Registro,35055,Registro,350005,Registro,3502,Sorocaba
+3542701,354270,Restinga,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3542800,354280,Ribeira,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3542909,354290,Ribeirão Bonito,35025,São Carlos,350037,São Carlos,3509,Araraquara
+3543006,354300,Ribeirão Branco,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3543105,354310,Ribeirão Corrente,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3543204,354320,Ribeirão do Sul,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3543238,354323,Ribeirão dos Índios,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3543253,354325,Ribeirão Grande,35044,Capão Bonito,350004,Itapeva,3502,Sorocaba
+3543303,354330,Ribeirão Pires,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3543402,354340,Ribeirão Preto,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3543501,354350,Riversul,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3543600,354360,Rifaina,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3543709,354370,Rincão,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3543808,354380,Rinópolis,35035,Adamantina,350016,Tupã,3504,Marília
+3543907,354390,Rio Claro,35026,Rio Claro,350046,Rio Claro,3510,Campinas
+3544004,354400,Rio das Pedras,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3544103,354410,Rio Grande da Serra,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3544202,354420,Riolândia,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3544251,354425,Rosana,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3544301,354430,Roseira,35051,Guaratinguetá,350052,Guaratinguetá,3511,São José dos Campos
+3544400,354440,Rubiácea,35017,Araçatuba,350022,Araçatuba,3506,Araçatuba
+3544509,354450,Rubinéia,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3544608,354460,Sabino,35019,Lins,350012,Lins,3503,Bauru
+3544707,354470,Sagres,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3544806,354480,Sales,35008,Novo Horizonte,350025,São José do Rio Preto,3507,São José do Rio Preto
+3544905,354490,Sales Oliveira,35010,São Joaquim da Barra,350034,São Joaquim da Barra ¿ Orlândia,3508,Ribeirão Preto
+3545001,354500,Salesópolis,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3545100,354510,Salmourão,35035,Adamantina,350019,Adamantina - Lucélia,3505,Presidente Prudente
+3545159,354515,Saltinho,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3545209,354520,Salto,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3545308,354530,Salto de Pirapora,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3545407,354540,Salto Grande,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3545506,354550,Sandovalina,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3545605,354560,Santa Adélia,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3545704,354570,Santa Albertina,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3545803,354580,Santa Bárbara d'Oeste,35032,Campinas,350038,Campinas,3510,Campinas
+3546009,354600,Santa Branca,35050,São José dos Campos,350049,São José dos Campos,3511,São José dos Campos
+3546108,354610,Santa Clara d'Oeste,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3546207,354620,Santa Cruz da Conceição,35027,Limeira,350045,Araras,3510,Campinas
+3546256,354625,Santa Cruz da Esperança,35015,Batatais,350031,Ribeirão Preto,3508,Ribeirão Preto
+3546306,354630,Santa Cruz das Palmeiras,35029,Pirassununga,350044,São João da Boa Vista,3510,Campinas
+3546405,354640,Santa Cruz do Rio Pardo,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3546504,354650,Santa Ernestina,35013,Jaboticabal,350031,Ribeirão Preto,3508,Ribeirão Preto
+3546603,354660,Santa Fé do Sul,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3546702,354670,Santa Gertrudes,35027,Limeira,350046,Rio Claro,3510,Campinas
+3546801,354680,Santa Isabel,35059,Guarulhos,350001,São Paulo,3501,São Paulo
+3546900,354690,Santa Lúcia,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3547007,354700,Santa Maria da Serra,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3547106,354710,Santa Mercedes,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3547205,354720,Santana da Ponte Pensa,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3547304,354730,Santana de Parnaíba,35057,Osasco,350001,São Paulo,3501,São Paulo
+3547403,354740,Santa Rita d'Oeste,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3547502,354750,Santa Rita do Passa Quatro,35014,Ribeirão Preto,350037,São Carlos,3509,Araraquara
+3547601,354760,Santa Rosa de Viterbo,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3547650,354765,Santa Salete,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3547700,354770,Santo Anastácio,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3547809,354780,Santo André,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3547908,354790,Santo Antônio da Alegria,35015,Batatais,350031,Ribeirão Preto,3508,Ribeirão Preto
+3548005,354800,Santo Antônio de Posse,35031,Mogi Mirim,350038,Campinas,3510,Campinas
+3548054,354805,Santo Antônio do Aracanguá,35017,Araçatuba,350022,Araçatuba,3506,Araçatuba
+3548104,354810,Santo Antônio do Jardim,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3548203,354820,Santo Antônio do Pinhal,35049,Campos do Jordão,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3548302,354830,Santo Expedito,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3548401,354840,Santópolis do Aguapeí,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3548500,354850,Santos,35063,Santos,350002,Santos,3501,São Paulo
+3548609,354860,São Bento do Sapucaí,35049,Campos do Jordão,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3548708,354870,São Bernardo do Campo,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3548807,354880,São Caetano do Sul,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3548906,354890,São Carlos,35025,São Carlos,350037,São Carlos,3509,Araraquara
+3549003,354900,São Francisco,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3549102,354910,São João da Boa Vista,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3549201,354920,São João das Duas Pontes,35002,Fernandópolis,350029,Fernandópolis,3507,São José do Rio Preto
+3549250,354925,São João de Iracema,35006,Auriflama,350029,Fernandópolis,3507,São José do Rio Preto
+3549300,354930,São João do Pau d'Alho,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3549409,354940,São Joaquim da Barra,35010,São Joaquim da Barra,350034,São Joaquim da Barra ¿ Orlândia,3508,Ribeirão Preto
+3549508,354950,São José da Bela Vista,35012,Franca,350033,Franca,3508,Ribeirão Preto
+3549607,354960,São José do Barreiro,35052,Bananal,350053,Cruzeiro,3511,São José dos Campos
+3549706,354970,São José do Rio Pardo,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3549805,354980,São José do Rio Preto,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3549904,354990,São José dos Campos,35050,São José dos Campos,350049,São José dos Campos,3511,São José dos Campos
+3549953,354995,São Lourenço da Serra,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3550001,355000,São Luiz do Paraitinga,35053,Paraibuna/Paraitinga,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3550100,355010,São Manuel,35023,Botucatu,350011,Botucatu,3503,Bauru
+3550209,355020,São Miguel Arcanjo,35045,Piedade,350006,Itapetininga,3502,Sorocaba
+3550308,355030,São Paulo,35061,São Paulo,350001,São Paulo,3501,São Paulo
+3550407,355040,São Pedro,35028,Piracicaba,350040,Piracicaba,3510,Campinas
+3550506,355050,São Pedro do Turvo,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3550605,355060,São Roque,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3550704,355070,São Sebastião,35054,Caraguatatuba,350051,Caraguatatuba - Ubatuba - São Sebastião,3511,São José dos Campos
+3550803,355080,São Sebastião da Grama,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3550902,355090,São Simão,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3551009,355100,São Vicente,35063,Santos,350002,Santos,3501,São Paulo
+3551108,355110,Sarapuí,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3551207,355120,Sarutaiá,35040,Ourinhos,350017,Piraju,3504,Marília
+3551306,355130,Sebastianópolis do Sul,35007,Nhandeara,350027,Votuporanga,3507,São José do Rio Preto
+3551405,355140,Serra Azul,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3551504,355150,Serrana,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3551603,355160,Serra Negra,35033,Amparo,350048,Amparo,3510,Campinas
+3551702,355170,Sertãozinho,35014,Ribeirão Preto,350031,Ribeirão Preto,3508,Ribeirão Preto
+3551801,355180,Sete Barras,35055,Registro,350005,Registro,3502,Sorocaba
+3551900,355190,Severínia,35005,Catanduva,350032,Barretos,3508,Ribeirão Preto
+3552007,355200,Silveiras,35052,Bananal,350053,Cruzeiro,3511,São José dos Campos
+3552106,355210,Socorro,35033,Amparo,350041,Bragança Paulista,3510,Campinas
+3552205,355220,Sorocaba,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3552304,355230,Sud Mennucci,35016,Andradina,350024,Andradina,3506,Araçatuba
+3552403,355240,Sumaré,35032,Campinas,350038,Campinas,3510,Campinas
+3552502,355250,Suzano,35062,Mogi das Cruzes,350001,São Paulo,3501,São Paulo
+3552551,355255,Suzanápolis,35016,Andradina,350028,Jales,3507,São José do Rio Preto
+3552601,355260,Tabapuã,35005,Catanduva,350026,Catanduva,3507,São José do Rio Preto
+3552700,355270,Tabatinga,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3552809,355280,Taboão da Serra,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3552908,355290,Taciba,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3553005,355300,Taguaí,35040,Ourinhos,350007,Avaré,3502,Sorocaba
+3553104,355310,Taiaçu,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3553203,355320,Taiúva,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3553302,355330,Tambaú,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3553401,355340,Tanabi,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3553500,355350,Tapiraí,35045,Piedade,350003,Sorocaba,3502,Sorocaba
+3553609,355360,Tapiratiba,35030,São João da Boa Vista,350047,São José do Rio Pardo - Mococa,3510,Campinas
+3553658,355365,Taquaral,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3553708,355370,Taquaritinga,35013,Jaboticabal,350036,Araraquara,3509,Araraquara
+3553807,355380,Taquarituba,35041,Itapeva,350007,Avaré,3502,Sorocaba
+3553856,355385,Taquarivaí,35041,Itapeva,350004,Itapeva,3502,Sorocaba
+3553906,355390,Tarabai,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3553955,355395,Tarumã,35039,Assis,350014,Assis,3504,Marília
+3554003,355400,Tatuí,35043,Tatuí,350008,Tatuí,3502,Sorocaba
+3554102,355410,Taubaté,35050,São José dos Campos,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3554201,355420,Tejupá,35040,Ourinhos,350017,Piraju,3504,Marília
+3554300,355430,Teodoro Sampaio,35036,Presidente Prudente,350018,Presidente Prudente,3505,Presidente Prudente
+3554409,355440,Terra Roxa,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3554508,355450,Tietê,35028,Piracicaba,350003,Sorocaba,3502,Sorocaba
+3554607,355460,Timburi,35040,Ourinhos,350017,Piraju,3504,Marília
+3554656,355465,Torre de Pedra,35043,Tatuí,350008,Tatuí,3502,Sorocaba
+3554706,355470,Torrinha,35026,Rio Claro,350010,Jaú,3503,Bauru
+3554755,355475,Trabiju,35024,Araraquara,350036,Araraquara,3509,Araraquara
+3554805,355480,Tremembé,35050,São José dos Campos,350050,Taubaté - Pindamonhangaba,3511,São José dos Campos
+3554904,355490,Três Fronteiras,35001,Jales,350030,Santa Fé do Sul,3507,São José do Rio Preto
+3554953,355495,Tuiuti,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3555000,355500,Tupã,35037,Tupã,350016,Tupã,3504,Marília
+3555109,355510,Tupi Paulista,35034,Dracena,350020,Dracena,3505,Presidente Prudente
+3555208,355520,Turiúba,35018,Birigui,350023,Birigui - Penápolis,3506,Araçatuba
+3555307,355530,Turmalina,35002,Fernandópolis,350028,Jales,3507,São José do Rio Preto
+3555356,355535,Ubarana,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3555406,355540,Ubatuba,35054,Caraguatatuba,350051,Caraguatatuba - Ubatuba - São Sebastião,3511,São José dos Campos
+3555505,355550,Ubirajara,35020,Bauru,350009,Bauru,3503,Bauru
+3555604,355560,Uchoa,35004,São José do Rio Preto,350025,São José do Rio Preto,3507,São José do Rio Preto
+3555703,355570,União Paulista,35007,Nhandeara,350025,São José do Rio Preto,3507,São José do Rio Preto
+3555802,355580,Urânia,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3555901,355590,Uru,35020,Bauru,350012,Lins,3503,Bauru
+3556008,355600,Urupês,35008,Novo Horizonte,350025,São José do Rio Preto,3507,São José do Rio Preto
+3556107,355610,Valentim Gentil,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3556206,355620,Valinhos,35032,Campinas,350038,Campinas,3510,Campinas
+3556305,355630,Valparaíso,35017,Araçatuba,350022,Araçatuba,3506,Araçatuba
+3556354,355635,Vargem,35048,Bragança Paulista,350041,Bragança Paulista,3510,Campinas
+3556404,355640,Vargem Grande do Sul,35030,São João da Boa Vista,350044,São João da Boa Vista,3510,Campinas
+3556453,355645,Vargem Grande Paulista,35060,Itapecerica da Serra,350001,São Paulo,3501,São Paulo
+3556503,355650,Várzea Paulista,35047,Jundiaí,350039,Jundiaí,3510,Campinas
+3556602,355660,Vera Cruz,35038,Marília,350013,Marília,3504,Marília
+3556701,355670,Vinhedo,35032,Campinas,350038,Campinas,3510,Campinas
+3556800,355680,Viradouro,35013,Jaboticabal,350032,Barretos,3508,Ribeirão Preto
+3556909,355690,Vista Alegre do Alto,35013,Jaboticabal,350026,Catanduva,3507,São José do Rio Preto
+3556958,355695,Vitória Brasil,35001,Jales,350028,Jales,3507,São José do Rio Preto
+3557006,355700,Votorantim,35046,Sorocaba,350003,Sorocaba,3502,Sorocaba
+3557105,355710,Votuporanga,35003,Votuporanga,350027,Votuporanga,3507,São José do Rio Preto
+3557154,355715,Zacarias,35004,São José do Rio Preto,350023,Birigui - Penápolis,3506,Araçatuba
+3557204,355720,Chavantes,35040,Ourinhos,350015,Ourinhos,3504,Marília
+3557303,355730,Estiva Gerbi,35031,Mogi Mirim,350043,Mogi Guaçu,3510,Campinas

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/municipios_SP_recortes_IBGE.csv
+!data/raw/FONTE_CIB84_2025.md
+data/processed/*
+!data/processed/.gitkeep
+outputs/*
+!outputs/.gitkeep
